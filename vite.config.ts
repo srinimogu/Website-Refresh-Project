@@ -6,7 +6,7 @@ import path from "node:path";
 // Change this if you rename the repository.
 // For https://<user>.github.io/Website-Refresh-Project/ the base must be "/Website-Refresh-Project/".
 export default defineConfig({
-  base: "/Website-Refresh-Project/",
+  base: "/mem-academy-gh/",
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
